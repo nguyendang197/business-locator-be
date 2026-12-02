@@ -39,55 +39,62 @@ public class Task {
         return this.id;
     }
 
-    public void setId(Integer id) {
+    public Task setId(Integer id) {
         this.id = id;
+        return this;
     }
 
     public String getName() {
         return this.name;
     }
 
-    public void setName(String name) {
+    public Task setName(String name) {
         this.name = name;
+        return this;
     }
 
     public String getDescription() {
         return this.description;
     }
 
-    public void setDescription(String description) {
+    public Task setDescription(String description) {
         this.description = description;
+        return this;
     }
 
     public TaskStatusEnum getStatus() {
         return this.status;
     }
 
-    public void setStatus(TaskStatusEnum status) {
+    public Task setStatus(TaskStatusEnum status) {
         this.status = status;
+        return this;
     }
 
     public Date getDueDate() {
         return this.dueDate;
     }
 
-    public void setDueDate(Date dueDate) {
+    public Task setDueDate(Date dueDate) {
         this.dueDate = dueDate;
+        return this;
     }
 
     public Date getCreatedAt() {
         return this.createdAt;
     }
 
-    public void setCreatedAt(Date createdAt) {
+    public Task setCreatedAt(Date createdAt) {
         this.createdAt = createdAt;
+        return this;
     }
 
     public Date getUpdatedAt() {
         return this.updatedAt;
     }
 
-    public void setUpdatedAt(Date updatedAt) {
+    public Task setUpdatedAt(Date updatedAt) {
         this.updatedAt = updatedAt;
+        return this;
     }
 }
